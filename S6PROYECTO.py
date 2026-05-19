@@ -2,14 +2,17 @@
 
 dic1 = {'id' : [],'Titulo' : [], 'Estado' : [] , 'Prioridad':[]}
 
-
 while True:
     print("1.Crear tarea")
     print("2.Ver tareas")
     print("3.Actualizar tarea")
     print("4.Eliminar tarea")
     print("5.Salir")
-    opcion= int(input("Selecione una opcion: "))
+    try:
+        opcion= int(input("Selecione una opcion: "))
+    except ValueError:
+        print("Ingresa una opcion valida")
+        continue
     if opcion == 1:
         Titulo = input("Nombre de la tarea que deseas agregar: ")
         Prioridad= input("Indique el nivel de prioridad:(Alto,Medio,Bajo) ")
@@ -37,11 +40,11 @@ while True:
                 dic1['Estado'][index2] = "Completado"
                 print("Cambio realizado con exito")
             elif opcion2 == "P":
-                    prioridad2= input("Escoge la nueva prioridad que tendrá:(Alto,Medio,Bajo) ")
-                    dic1['Prioridad'][index2] = prioridad2
-                    print("Cambio realizado con exito")
-        else:
-            print("No hay ningun titulo en la base de datos")
+                prioridad2= input("Escoge la nueva prioridad que tendrá:(Alto,Medio,Bajo) ")
+                dic1['Prioridad'][index2] = prioridad2
+                print("Cambio realizado con exito")
+            else:
+                print("No hay ningun titulo en la base de datos")
     elif opcion == 4:
         eliminar = input("Escribe el titulo que deseas eliminar: ")
         if eliminar in dic1['Titulo']:
@@ -53,10 +56,11 @@ while True:
             print("Titulo eliminado con exito")
         else:
             print("No hay ningun titulo en la base de datos")
-
     else: 
         print("Finalizando programa...")
         break
+
+
 
     
 
