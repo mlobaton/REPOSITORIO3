@@ -56,9 +56,11 @@ while True:
             print("Titulo eliminado con exito")
         else:
             print("No hay ningun titulo en la base de datos")
-    else: 
+    elif opcion == 5: 
         print("Finalizando programa...")
         break
+    else:
+        print("Ingresa una opcion valida")
 
 
 
