@@ -1,13 +1,14 @@
-print("1.Crear tarea")
-print("2.Ver tareas")
-print("3.Actualizar tarea")
-print("4.Eliminar tarea")
-print("5.Salir")
+
 
 dic1 = {'id' : [],'Titulo' : [], 'Estado' : [] , 'Prioridad':[]}
 
 
 while True:
+    print("1.Crear tarea")
+    print("2.Ver tareas")
+    print("3.Actualizar tarea")
+    print("4.Eliminar tarea")
+    print("5.Salir")
     opcion= int(input("Selecione una opcion: "))
     if opcion == 1:
         Titulo = input("Nombre de la tarea que deseas agregar: ")
